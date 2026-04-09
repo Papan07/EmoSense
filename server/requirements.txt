@@ -1,0 +1,9 @@
+opencv-python>=4.8.0
+deepface>=0.0.84
+tf-keras>=2.15.0
+numpy>=1.24.0
+pyttsx3
+SpeechRecognition
+PyAudio
+google-generativeai
+python-dotenv
